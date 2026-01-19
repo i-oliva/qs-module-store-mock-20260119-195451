@@ -1,0 +1,34 @@
+{
+  "id": "qs.hello",
+  "name": "Hello Module",
+  "version": "0.2.0",
+  "coreVersion": ">=1.0.0 <2.0.0",
+  "executionContexts": [
+    "server-in-process"
+  ],
+  "backend": "dist/backend/index.js",
+  "capabilities": {
+    "dataAccess": {
+      "read": [
+        "qs.hello.greeting.v1",
+        "qs.hello.extra.v1"
+      ],
+      "write": [
+        "qs.hello.greeting.v1"
+      ]
+    },
+    "jobs": [
+      "qs.hello.run"
+    ],
+    "uiSurfaces": {
+      "pages": [
+        {
+          "id": "qs.hello",
+          "path": "/dashboard/modules/qs.hello",
+          "title": "Hello Module"
+        }
+      ],
+      "widgets": []
+    }
+  }
+}
